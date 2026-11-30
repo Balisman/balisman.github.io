@@ -27,6 +27,20 @@ export type Release = {
 export function UseReleases(): Release[] {
   return [
     {
+      version: "1.2.57",
+      date: "2026-11-30",
+      changes: [
+        { type: "text", text: { ja: "ウェブサイト全体のビジュアル面での改善を多岐にわたって実施しました", en: "Improved view on mobile, and adjusted some elements across the site." } },
+		{ type: "tpl", id: "add_record", game: "th06", shot: "MarisaA", player:"Balisman" },
+		{ type: "tpl", id: "add_record", game: "th10", shot: "ReimuA", player:"HalRin" },
+		{ type: "tpl", id: "add_record", game: "th18", shot: "Sakuya", player:"ChickenButtXD" },
+		{ type: "tpl", id: "add_record", game: "th18", shot: "Sakuya", player:"HalRin" },
+		{ type: "tpl", id: "add_record", game: "th20", shot: "ReimuG2", player:"はる" },
+		{ type: "tpl", id: "add_record", game: "th20", shot: "ReimuY2", player:"すず" },
+		{ type: "tpl", id: "add_record", game: "th20", shot: "ReimuY2", player:"はる" },
+      ],
+    },
+    {
       version: "1.2.56",
       date: "2026-11-23",
       changes: [

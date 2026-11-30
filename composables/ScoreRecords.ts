@@ -802,6 +802,15 @@ export function useScoreRecords() {
       },
     },
     Balisman: {
+      th06: {
+		MarisaA: {
+          score: 500610700,
+          status: "good",
+          date: "2026-11-24T15:30:00",
+          replay: "th6_ud0110.rpy",
+          detail: "-",
+        },
+      },
       th06NC: {
 		MarisaA: {
           score: 656003380,
@@ -1338,6 +1347,15 @@ export function useScoreRecords() {
           status: "good",
           date: "2026-09-29T15:30:00",
           replay: "th14_ud0108.rpy",
+          detail: "-",
+        },
+      },
+      th18: {
+		Sakuya: {
+          score: 5179076600,
+          status: "good",
+          date: "2026-11-23T15:30:00",
+          replay: "th18_ud0071.rpy",
           detail: "-",
         },
       },
@@ -2266,6 +2284,15 @@ export function useScoreRecords() {
       },
     },
     HalRin: {
+      th10: {
+		ReimuA: {
+          score: 952501330,
+          status: "good",
+          date: "2026-11-24T15:30:00",
+          replay: "th10_ud0154.rpy",
+          detail: "-",
+        },
+      },
       th11: {
         ReimuA: {
           score: 1012933180,
@@ -2281,6 +2308,15 @@ export function useScoreRecords() {
           status: "great",
           date: "2026-09-29T15:30:00",
           replay: "th14_ud0109.rpy",
+          detail: "-",
+        },
+      },
+      th18: {
+		Sakuya: {
+          score: 5944375000,
+          status: "good",
+          date: "2026-11-25T15:30:00",
+          replay: "th18_ud0072.rpy",
           detail: "-",
         },
       },
@@ -11208,10 +11244,10 @@ export function useScoreRecords() {
     "すず": {
       th20: {
 		ReimuY2: {
-          score: 660236440,
-          status: "good",
-          date: "2026-11-07T15:30:00",
-          replay: "th20_ud0157.rpy",
+          score: 741423240,
+          status: "great",
+          date: "2026-11-30T15:30:00",
+          replay: "th20_ud0163.rpy",
           detail: "-",
         },
 		MarisaY2: {
@@ -11251,10 +11287,10 @@ export function useScoreRecords() {
           detail: "-",
         },
 		ReimuY2: {
-          score: 728299170,
+          score: 792500200,
           status: "great",
-          date: "2026-10-09T15:30:00",
-          replay: "th20_ud0126.rpy",
+          date: "2026-11-29T15:30:00",
+          replay: "th20_ud0164.rpy",
           detail: "-",
         },
 		ReimuG1: {
@@ -11264,7 +11300,13 @@ export function useScoreRecords() {
           replay: "th20_ud0137.rpy",
           detail: "-",
         },
-		
+		ReimuG2: {
+          score: 612172330,
+          status: "good",
+          date: "2026-11-28T15:30:00",
+          replay: "th20_ud0162.rpy",
+          detail: "-",
+        },
 		MarisaR1: {
           score: 614647250,
           status: "good",
